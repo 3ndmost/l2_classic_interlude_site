@@ -12,6 +12,7 @@ Windows screenshots (Pictures/Screenshots, "Screenshot <date> <time>.png"), copi
 one for private details before it goes on the public page.
 
 ## 2026-11-29
+- [Items & inventory] Enchanted weapons glow at full size again | The glow and water effect of enchanted weapons had shrunk to two thirds since the stairs fix narrowed players' size in the client; they now take the character's real size, as the weapon itself does. | 789e82c
 - [Items & inventory] Crafters for everyone | Dwarven crafters offer material recipes too, keep a record of the items they crafted for themselves and for others, and bots buy each grade's weapon first, then armour, then jewels. | a01cbb7b 0ce4e54b f9b19060
 - [Quests & tutorial] Quest drops understood | Bots know how many of each quest item a monster drops and which item must be held for it, so they stop hunting once a branch is complete and go back to the quest's NPC. | f066dea8 81b353b6
 - [GM tools] Raids that see it through | Raid parties stay through deaths (the fallen come back), loot every party's share, and pick a boss already hurt first; adena is picked up right after each kill. | 1ef6f66e 477103ef
