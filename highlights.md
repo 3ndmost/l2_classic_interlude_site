@@ -12,6 +12,9 @@ Windows screenshots (Pictures/Screenshots, "Screenshot <date> <time>.png"), copi
 one for private details before it goes on the public page.
 
 ## 2026-11-29
+- [Items & inventory] Crafters for everyone | Dwarven crafters offer material recipes too, keep a record of the items they crafted for themselves and for others, and bots buy each grade's weapon first, then armour, then jewels. | a01cbb7b 0ce4e54b f9b19060
+- [Quests & tutorial] Quest drops understood | Bots know how many of each quest item a monster drops and which item must be held for it, so they stop hunting once a branch is complete and go back to the quest's NPC. | f066dea8 81b353b6
+- [GM tools] Raids that see it through | Raid parties stay through deaths (the fallen come back), loot every party's share, and pick a boss already hurt first; adena is picked up right after each kill. | 1ef6f66e 477103ef
 - [GM tools] Bots raid the raid bosses | Bots of a boss's level gather in 2 to 4 full parties (a knight tank leading each, healers, buffers, mages and fighters), loot at random in one command channel, kill the minions first and then the boss, the tank drawing the monsters to itself with its hate skills. Raid drops are never sold to NPCs, only in players' shops. The Bosses tab shows each fight live: the boss's life, its minions, and every party with its members' HP, MP and buffs. | e7df94e5 2a56a587
 - [Items & inventory] Bots gear up by grade and class | Each bot aims at the best piece for its class (damage and speed for fighters, M. Atk. for mages, defence and MP for supports), never a mage's weapon for a fighter, saves for the next grade in its last levels before it, keeps crafting materials off the NPCs, and looks through every player's shop for a cheaper upgrade. | 304fb308 26017a9a 6b2f4ddd
 - [Quests & tutorial] Dangerous quests done with help | A quester in trouble calls bots of its level to hunt with it; the party hunts on when a helper leaves. | 4821255a
