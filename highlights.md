@@ -11,6 +11,10 @@ Maps & zones, Client UI, Other). The commits (their first characters are enough)
 Windows screenshots (Pictures/Screenshots, "Screenshot <date> <time>.png"), copied small into docs/shots: check each
 one for private details before it goes on the public page.
 
+## 2026-12-19
+- [Maps & zones] The middle of Giran's square is solid | The statue's terrace, the four blocks and the eight corner posts of Giran's square are walls in the server's ground data now, as they are in the game client. Bots used to walk straight through them and players got stuck or squeezed in between; everybody goes round them. |
+- [GM tools] Titles show what each bot really does | Hunting, Questing, Class Quest, Raid Boss kill, Helping, Catacombs, Crafting or Trading: the title over a bot follows what it does now, and stays through a trip to town for supplies. | e449b226
+
 ## 2026-12-13
 - [Camera & movement] Bots go wherever a player can go | The adventurer bots got a new way of moving, built from the server's own ground data: a road network over the whole map, bridges before swimming, gatekeepers into the dungeons, shops entered by their door. They walk trips of up to 6 minutes; for longer ones they use a gatekeeper or a Scroll of Escape and land on the game's real teleport spots. With up to 1,500 of them at once, 6,646 of the 6,851 places tried were reached; the others are nearly all boss lairs, castles and clan halls, shut to players too. | 45f9d595 e9829419 d2f850f8 68a9900a 35416ebe
 - [Maps & zones] Sonia and Lara of Dion can be talked to | The two merchants stand behind a counter that the server's ground data took for a wall up to the roof, so nobody could talk to them from the street. The counter now has its real height in that data. | 01ec7e18
